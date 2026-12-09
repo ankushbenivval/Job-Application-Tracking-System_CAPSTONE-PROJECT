@@ -1,0 +1,87 @@
+Application_ID,Company,Role,Date_Applied,Salary,Skills_Required,Status,Description,Salary_Imputed,Salary_Norm
+1023,Swiggy,ML Intern,2026-07-01,33000,pandas;numpy;python,Interviewing,Join our team as a ML Intern. Must know pandas; numpy and python are good to have.,False,0.145
+1012,Swiggy,Data Analyst,2026-07-04,51000,sql;power bi;statistics,Offered,"Data Analyst role: work on real projects using sql, power bi and statistics. Good communication required.",False,0.361
+1047,TCS,Python Developer,2026-07-06,64000,git;django;sql,Applied,Looking for a Python Developer with strong git and django skills. Knowledge of sql is a plus.,False,0.518
+1007,Tech Mahindra,Python Developer,2026-07-08,79000,api;python;django,Rejected,Looking for a Python Developer with strong api and python skills. Knowledge of django is a plus.,False,0.699
+1081,Deloitte,ML Intern,2026-07-09,22000,machine learning;statistics;pandas,Interviewing,The ML Intern will use machine learning and statistics daily to support business teams. Experience with pandas preferred.,False,0.012
+1051,Capgemini,Software Engineer,2026-07-12,73000,sql;api;python,Interviewing,Join our team as a Software Engineer. Must know sql; api and python are good to have.,False,0.627
+1041,TCS,Business Analyst,2026-07-15,46000,presentation;excel;power bi,Applied,Join our team as a Business Analyst. Must know presentation; excel and power bi are good to have.,False,0.301
+1064,Wipro,Cyber Security Analyst,2026-07-15,77000,siem;python;linux,Applied,The Cyber Security Analyst will use siem and python daily to support business teams. Experience with linux preferred.,False,0.675
+1053,TCS,Software Engineer,2026-07-15,88000,python;api;sql,Applied,Looking for a Software Engineer with strong python and api skills. Knowledge of sql is a plus.,True,0.807
+1085,TCS,Cyber Security Analyst,2026-07-15,77000,linux;networking;siem,Applied,Join our team as a Cyber Security Analyst. Must know linux; networking and siem are good to have.,True,0.675
+1056,Freshworks,Software Engineer,2026-07-19,90000,data structures;python;sql,Rejected,"Software Engineer role: work on real projects using data structures, python and sql. Good communication required.",False,0.831
+1055,Tech Mahindra,Python Developer,2026-07-21,74000,flask;django;sql,Offered,The Python Developer will use flask and django daily to support business teams. Experience with sql preferred.,False,0.639
+1054,Tech Mahindra,Software Engineer,2026-07-23,95000,python;java;git,Rejected,The Software Engineer will use python and java daily to support business teams. Experience with git preferred.,False,0.892
+1022,Razorpay,Python Developer,2026-07-23,76000,flask;python;api,Applied,The Python Developer will use flask and python daily to support business teams. Experience with api preferred.,False,0.663
+1061,Paytm,Software Engineer,2026-07-23,104000,sql;git;python,Interviewing,Join our team as a Software Engineer. Must know sql; git and python are good to have.,False,1.0
+1071,TCS,Software Engineer,2026-07-24,89000,data structures;python;sql,Applied,Looking for a Software Engineer with strong data structures and python skills. Knowledge of sql is a plus.,False,0.819
+1042,Paytm,Business Analyst,2026-07-27,68000,presentation;power bi;communication,Rejected,The Business Analyst will use presentation and power bi daily to support business teams. Experience with communication preferred.,False,0.566
+1015,Amazon,Software Engineer,2026-08-03,70000,git;java;data structures,Applied,Looking for a Software Engineer with strong git and java skills. Knowledge of data structures is a plus.,False,0.59
+1037,Amazon,Cyber Security Analyst,2026-08-05,84000,linux;siem;firewalls,Applied,The Cyber Security Analyst will use linux and siem daily to support business teams. Experience with firewalls preferred.,False,0.759
+1080,Tech Mahindra,Data Analyst,2026-08-06,72000,sql;statistics;python,Applied,"Data Analyst role: work on real projects using sql, statistics and python. Good communication required.",False,0.614
+1018,Freshworks,Data Analyst,2026-08-07,60000,sql;tableau;statistics,Rejected,Looking for a Data Analyst with strong sql and tableau skills. Knowledge of statistics is a plus.,False,0.47
+1013,Freshworks,Software Engineer,2026-08-08,77000,api;sql;python,Interviewing,"Software Engineer role: work on real projects using api, sql and python. Good communication required.",False,0.675
+1027,TCS,Data Analyst,2026-08-09,53000,statistics;sql;python,Applied,"Data Analyst role: work on real projects using statistics, sql and python. Good communication required.",False,0.386
+1040,HCL,Python Developer,2026-08-11,77000,django;api;sql,Interviewing,"Python Developer role: work on real projects using django, api and sql. Good communication required.",False,0.675
+1083,Paytm,Business Analyst,2026-08-14,68000,power bi;sql;excel,Applied,Join our team as a Business Analyst. Must know power bi; sql and excel are good to have.,False,0.566
+1072,Paytm,Data Analyst,2026-08-16,57000,power bi;excel;statistics,Applied,The Data Analyst will use power bi and excel daily to support business teams. Experience with statistics preferred.,False,0.434
+1017,TCS,Python Developer,2026-08-16,69000,api;sql;git,Interviewing,The Python Developer will use api and sql daily to support business teams. Experience with git preferred.,False,0.578
+1001,HCL,Business Analyst,2026-08-18,57000,excel;presentation;communication,Applied,"Business Analyst role: work on real projects using excel, presentation and communication. Good communication required.",False,0.434
+1066,Flipkart,Business Analyst,2026-08-23,56000,excel;power bi;presentation,Rejected,Looking for a Business Analyst with strong excel and power bi skills. Knowledge of presentation is a plus.,False,0.422
+1028,Freshworks,Cyber Security Analyst,2026-08-23,50000,networking;python;linux,Interviewing,The Cyber Security Analyst will use networking and python daily to support business teams. Experience with linux preferred.,False,0.349
+1021,Infosys,Business Analyst,2026-08-24,42000,sql;presentation;excel,Applied,Join our team as a Business Analyst. Must know sql; presentation and excel are good to have.,False,0.253
+1045,Capgemini,ML Intern,2026-08-25,34000,statistics;numpy;python,Rejected,"ML Intern role: work on real projects using statistics, numpy and python. Good communication required.",False,0.157
+1070,HCL,Software Engineer,2026-08-26,65000,data structures;api;git,Interviewing,"Software Engineer role: work on real projects using data structures, api and git. Good communication required.",False,0.53
+1009,HCL,Business Analyst,2026-08-26,65000,excel;power bi;presentation,Rejected,Looking for a Business Analyst with strong excel and power bi skills. Knowledge of presentation is a plus.,False,0.53
+1008,Accenture,Data Analyst,2026-08-28,55000,excel;power bi;sql,Offered,The Data Analyst will use excel and power bi daily to support business teams. Experience with sql preferred.,False,0.41
+1058,Freshworks,Business Analyst,2026-08-28,55000,sql;excel;presentation,Interviewing,Join our team as a Business Analyst. Must know sql; excel and presentation are good to have.,True,0.41
+1002,Tech Mahindra,Data Analyst,2026-09-04,66000,python;statistics;power bi,Applied,Join our team as a Data Analyst. Must know python; statistics and power bi are good to have.,False,0.542
+1082,Paytm,Software Engineer,2026-09-05,79000,data structures;api;git,Applied,The Software Engineer will use data structures and api daily to support business teams. Experience with git preferred.,False,0.699
+1059,HCL,Data Analyst,2026-09-06,49000,sql;python;tableau,Applied,The Data Analyst will use sql and python daily to support business teams. Experience with tableau preferred.,False,0.337
+1004,Swiggy,Software Engineer,2026-09-07,88000,data structures;python;sql,Offered,Join our team as a Software Engineer. Must know data structures; python and sql are good to have.,True,0.807
+1011,Accenture,Python Developer,2026-09-08,57000,django;python;flask,Interviewing,"Python Developer role: work on real projects using django, python and flask. Good communication required.",False,0.434
+1016,Flipkart,Data Analyst,2026-09-11,66000,excel;python;sql,Offered,Looking for a Data Analyst with strong excel and python skills. Knowledge of sql is a plus.,False,0.542
+1065,Wipro,Cyber Security Analyst,2026-09-11,51000,networking;siem;linux,Applied,"Cyber Security Analyst role: work on real projects using networking, siem and linux. Good communication required.",False,0.361
+1006,Zomato,Python Developer,2026-09-14,66500,flask;sql;django,Rejected,The Python Developer will use flask and sql daily to support business teams. Experience with django preferred.,True,0.548
+1077,Tech Mahindra,Business Analyst,2026-09-15,51000,power bi;excel;presentation,Rejected,The Business Analyst will use power bi and excel daily to support business teams. Experience with presentation preferred.,False,0.361
+1039,Freshworks,ML Intern,2026-09-17,27000,python;machine learning;statistics,Applied,Join our team as a ML Intern. Must know python; machine learning and statistics are good to have.,False,0.072
+1068,HCL,Software Engineer,2026-09-18,95000,api;python;git,Applied,The Software Engineer will use api and python daily to support business teams. Experience with git preferred.,False,0.892
+1073,Zomato,Software Engineer,2026-09-18,88000,data structures;api;java,Applied,Join our team as a Software Engineer. Must know data structures; api and java are good to have.,False,0.807
+1034,Capgemini,Python Developer,2026-09-20,52000,api;django;python,Interviewing,The Python Developer will use api and django daily to support business teams. Experience with python preferred.,False,0.373
+1086,TCS,Software Engineer,2026-09-20,104000,git;java;api,Interviewing,The Software Engineer will use git and java daily to support business teams. Experience with api preferred.,False,1.0
+1057,Freshworks,Software Engineer,2026-09-21,97000,data structures;java;sql,Interviewing,Join our team as a Software Engineer. Must know data structures; java and sql are good to have.,False,0.916
+1043,Wipro,Cyber Security Analyst,2026-09-22,53000,networking;siem;python,Applied,The Cyber Security Analyst will use networking and siem daily to support business teams. Experience with python preferred.,False,0.386
+1020,Wipro,Software Engineer,2026-09-23,102000,api;python;git,Applied,"Software Engineer role: work on real projects using api, python and git. Good communication required.",False,0.976
+1063,Capgemini,Python Developer,2026-09-24,73000,git;flask;api,Applied,The Python Developer will use git and flask daily to support business teams. Experience with api preferred.,False,0.627
+1062,Paytm,Python Developer,2026-09-27,56000,git;python;api,Applied,"Python Developer role: work on real projects using git, python and api. Good communication required.",False,0.422
+1075,Accenture,Software Engineer,2026-10-02,64000,python;sql;git,Applied,"Software Engineer role: work on real projects using python, sql and git. Good communication required.",False,0.518
+1084,Infosys,Software Engineer,2026-10-04,66000,sql;python;java,Applied,"Software Engineer role: work on real projects using sql, python and java. Good communication required.",False,0.542
+1025,Paytm,Cyber Security Analyst,2026-10-05,84000,linux;python;networking,Interviewing,Join our team as a Cyber Security Analyst. Must know linux; python and networking are good to have.,False,0.759
+1024,Capgemini,Cyber Security Analyst,2026-10-05,89000,linux;firewalls;python,Rejected,"Cyber Security Analyst role: work on real projects using linux, firewalls and python. Good communication required.",False,0.819
+1060,TCS,Software Engineer,2026-10-05,78000,python;data structures;api,Offered,"Software Engineer role: work on real projects using python, data structures and api. Good communication required.",False,0.687
+1003,Paytm,Cyber Security Analyst,2026-10-06,74000,linux;firewalls;python,Applied,"Cyber Security Analyst role: work on real projects using linux, firewalls and python. Good communication required.",False,0.639
+1048,Freshworks,Software Engineer,2026-10-07,65000,data structures;git;api,Rejected,Looking for a Software Engineer with strong data structures and git skills. Knowledge of api is a plus.,False,0.53
+1010,Paytm,Cyber Security Analyst,2026-10-07,77000,linux;python;firewalls,Applied,"Cyber Security Analyst role: work on real projects using linux, python and firewalls. Good communication required.",True,0.675
+1069,Accenture,Business Analyst,2026-10-11,57000,power bi;excel;sql,Rejected,The Business Analyst will use power bi and excel daily to support business teams. Experience with sql preferred.,False,0.434
+1044,Accenture,Software Engineer,2026-10-11,98000,python;api;java,Applied,Join our team as a Software Engineer. Must know python; api and java are good to have.,False,0.928
+1014,Deloitte,Software Engineer,2026-10-12,88000,data structures;git;sql,Applied,Join our team as a Software Engineer. Must know data structures; git and sql are good to have.,True,0.807
+1079,Freshworks,Business Analyst,2026-10-13,42000,excel;sql;power bi,Applied,"Business Analyst role: work on real projects using excel, sql and power bi. Good communication required.",False,0.253
+1046,Accenture,Data Analyst,2026-10-13,52000,statistics;excel;sql,Applied,Looking for a Data Analyst with strong statistics and excel skills. Knowledge of sql is a plus.,False,0.373
+1038,Freshworks,Software Engineer,2026-10-13,88000,git;data structures;api,Offered,Looking for a Software Engineer with strong git and data structures skills. Knowledge of api is a plus.,True,0.807
+1031,Paytm,Python Developer,2026-10-13,57000,flask;python;django,Applied,Looking for a Python Developer with strong flask and python skills. Knowledge of django is a plus.,False,0.434
+1050,Flipkart,Software Engineer,2026-10-14,101000,api;python;java,Applied,Join our team as a Software Engineer. Must know api; python and java are good to have.,False,0.964
+1067,Capgemini,Python Developer,2026-10-14,53000,git;django;python,Applied,Looking for a Python Developer with strong git and django skills. Knowledge of python is a plus.,False,0.386
+1032,Capgemini,Business Analyst,2026-10-16,70000,presentation;excel;communication,Offered,"Business Analyst role: work on real projects using presentation, excel and communication. Good communication required.",False,0.59
+1049,Tech Mahindra,Python Developer,2026-10-17,56000,python;api;django,Rejected,Looking for a Python Developer with strong python and api skills. Knowledge of django is a plus.,False,0.422
+1019,Accenture,Business Analyst,2026-10-18,47000,excel;sql;power bi,Applied,Join our team as a Business Analyst. Must know excel; sql and power bi are good to have.,False,0.313
+1074,Flipkart,ML Intern,2026-10-19,21000,python;statistics;numpy,Applied,Join our team as a ML Intern. Must know python; statistics and numpy are good to have.,False,0.0
+1052,Zomato,Python Developer,2026-10-20,71000,git;django;python,Applied,Looking for a Python Developer with strong git and django skills. Knowledge of python is a plus.,False,0.602
+1033,Flipkart,Business Analyst,2026-10-22,54000,excel;sql;presentation,Applied,Looking for a Business Analyst with strong excel and sql skills. Knowledge of presentation is a plus.,False,0.398
+1005,Amazon,Software Engineer,2026-10-24,79000,git;sql;api,Applied,"Software Engineer role: work on real projects using git, sql and api. Good communication required.",False,0.699
+1078,Swiggy,ML Intern,2026-10-24,29000,python;machine learning;statistics,Applied,The ML Intern will use python and machine learning daily to support business teams. Experience with statistics preferred.,False,0.096
+1035,Capgemini,ML Intern,2026-10-25,36000,machine learning;statistics;python,Rejected,Looking for a ML Intern with strong machine learning and statistics skills. Knowledge of python is a plus.,False,0.181
+1029,Paytm,Python Developer,2026-10-27,50000,git;python;django,Applied,Looking for a Python Developer with strong git and python skills. Knowledge of django is a plus.,False,0.349
+1036,Tech Mahindra,Python Developer,2026-10-27,72000,sql;python;api,Applied,"Python Developer role: work on real projects using sql, python and api. Good communication required.",False,0.614
+1076,Capgemini,Business Analyst,2026-10-29,43000,power bi;presentation;excel,Applied,Join our team as a Business Analyst. Must know power bi; presentation and excel are good to have.,False,0.265
+1026,Deloitte,Cyber Security Analyst,2026-10-29,86000,python;siem;linux,Rejected,The Cyber Security Analyst will use python and siem daily to support business teams. Experience with linux preferred.,False,0.783
+1030,Amazon,Python Developer,2026-10-29,66500,django;python;flask,Interviewing,The Python Developer will use django and python daily to support business teams. Experience with flask preferred.,True,0.548
